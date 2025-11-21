@@ -1,0 +1,31 @@
+{
+    "name": "task-manager-mern",
+    "version": "1.0.0",
+    "description": "A full-stack Task Manager application built with MERN stack",
+    "main": "server.js",
+    "scripts": {
+        "start": "node backend/server.js",
+        "dev": "concurrently \"npm run server\" \"npm run client\"",
+        "server": "cd backend && npm run dev",
+        "client": "cd frontend && npm run dev",
+        "install-server": "cd backend && npm install",
+        "install-client": "cd frontend && npm install",
+        "install-all": "npm run install-server && npm run install-client",
+        "build": "cd frontend && npm run build"
+    },
+    "keywords": [
+        "mern",
+        "react",
+        "nodejs",
+        "express",
+        "mongodb",
+        "task-manager",
+        "jwt",
+        "authentication"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
